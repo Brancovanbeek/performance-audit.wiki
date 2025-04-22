@@ -1,5 +1,5 @@
 # Lighthouse test
-Ik ga mijn DDA website testen door een Lighthouse Test te doen op performance (prestaties) Accessibility (toegankelijkheid) en best practicus (ontwikkeling).
+Ik ga mijn DDA website testen door een Lighthouse Test te doen op performance (prestaties) Accessibility (toegankelijkheid) en best practices (ontwikkeling).
 
 ## Mobile test
 
